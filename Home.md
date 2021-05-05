@@ -1,6 +1,6 @@
 Welcome to the BAE-305-WaterSensor wiki!
 
-`#include <LiquidCrystal.h>
+```#include <LiquidCrystal.h>
 LiquidCrystal lcd(13,12,11,10,9,8);     //Connect the LCD to pins 8-13
 
 int pH=A1;
@@ -51,4 +51,4 @@ void loop()
         buf[j]=temp;
       }
     }
-  }`
+  }```
